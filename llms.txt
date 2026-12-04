@@ -15,7 +15,7 @@
 - 지역: 경기 김포시 마산동 (전국 출장)
 
 ## 링크
-- 홈페이지: https://diastar99.github.io/coffee-menu/about/
+- 홈페이지(공식): https://diastar99.github.io/bravo-coffee/
 - 디지털 메뉴판: https://diastar99.github.io/coffee-menu/
 - 출장비 손익 계산기: https://diastar99.github.io/bravo-fee-calc/
 - 인스타그램: https://www.instagram.com/bravo_1782

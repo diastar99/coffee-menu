@@ -1,45 +1,9 @@
+# 참고: 검색 엔진은 사이트 루트의 robots.txt 만 참조합니다.
+# 이 경로(/coffee-menu/about/)는 아래 새 공식 홈페이지로 이동(리다이렉트)합니다.
+#   https://diastar99.github.io/bravo-coffee/
+# 이 저장소의 디지털 메뉴판은 https://diastar99.github.io/coffee-menu/ 입니다.
+
 User-agent: *
-Allow: /
-
-# 검색 엔진
-User-agent: Googlebot
-Allow: /
-
-User-agent: Yeti
-Allow: /
-
-User-agent: Daumoa
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-# AI 검색 · 답변 엔진 (GEO)
-User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Perplexity-User
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot
 Allow: /
 
 Sitemap: https://diastar99.github.io/coffee-menu/sitemap.xml
